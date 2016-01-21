@@ -70,7 +70,7 @@ Sisällysluettelo ?
 
 Sidosryhmät (esimerkkejä)
 
-* [Linkki sidosryhmän omaan sivuun]()
+* [Linkki sidosryhmän omaan sivuun](https://www.lucidchart.com/publicSegments/view/a22d9116-602d-4e80-a576-af3f53a1d4b5/image.png)
 * Mungo consulting Oy, Palvelun tarjoaja
 * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
 * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
