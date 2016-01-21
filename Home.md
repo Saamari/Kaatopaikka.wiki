@@ -5,4 +5,4 @@ Welcome to the Kaatopaikka wiki!
 ##Paatti
 
 ###Soutuvene
-[Toinen sivu][Kissan_karvoja]
+[Toinen sivu](Kissan_karvoja)
