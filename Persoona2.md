@@ -18,4 +18,4 @@ Mahdollinen PetCapsule-yrittäjä
 
 Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
 
-[Video](https://www.lucidchart.com/publicSegments/view/e94c4e33-d9ad-4a41-af45-3afed59d7a6f/image.png)
+[Videopuhelu](https://www.lucidchart.com/publicSegments/view/e94c4e33-d9ad-4a41-af45-3afed59d7a6f/image.png)
