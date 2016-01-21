@@ -5,7 +5,4 @@ Welcome to the Kaatopaikka wiki!
 ##Paatti
 
 ###Soutuvene
-
-Welcome to the Observatory
-he hehehehehe
-* moooo
+(Toinen sivu)(Kissan_karvoja)
