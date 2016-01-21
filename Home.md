@@ -1,5 +1,5 @@
 Welcome to the Kaatopaikka wiki!
 
-Welcomr to the Observatory
+Welcome to the Observatory
 he hehehehehe
 * moooo
