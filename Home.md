@@ -5,6 +5,7 @@ Welcome to the Kaatopaikka wiki!
 |:---: |:---: | |:---: |:---: |
 
 | Kukko | Sari | 1000g |1000mm |
+#Uus
 
 
 
