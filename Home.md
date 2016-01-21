@@ -1,10 +1,10 @@
 Welcome to the Kaatopaikka wiki!
 
-###Laiva
+#Laiva
 
 ##Paatti
 
-#Soutuvene
+###Soutuvene
 
 Welcome to the Observatory
 he hehehehehe
